@@ -1,0 +1,47 @@
+{
+  "users": [
+    {
+      "id": "u_admin",
+      "username": "admin",
+      "passwordHash": "$2b$10$PCFuzdsoM9d7UjFblY9hXejxXYnXuiki5IsCeIAnsRqupiqfH5rXy",
+      "role": "admin",
+      "status": "active",
+      "expiresAt": "2099-12-31T23:59:59.000Z",
+      "deviceId": null,
+      "tokenVersion": 1,
+      "mustChangePassword": false
+    },
+    {
+      "id": "u_c6565fa8",
+      "username": "cc11",
+      "passwordHash": "$2b$10$m6I4ZATw2hXvXzYwmAHiG.hXqjdBpVT/bv9N/3.8.eGGd6YVoHlC.",
+      "role": "user",
+      "status": "active",
+      "expiresAt": "2027-01-02T10:32:47.915Z",
+      "deviceId": null,
+      "mustChangePassword": false,
+      "tokenVersion": 2
+    }
+  ],
+  "sessions": [],
+  "announcements": [],
+  "feedback": [],
+  "auditLogs": [
+    {
+      "id": "log_1798626850768_78ba57",
+      "createdAt": "2026-12-30T10:34:10.768Z",
+      "targetUsername": "cc11",
+      "actorUsername": "cc11",
+      "actionType": "self_change",
+      "note": "Password changed; sessions revoked"
+    },
+    {
+      "id": "log_1798626767984_dfe411",
+      "createdAt": "2026-12-30T10:32:47.984Z",
+      "targetUsername": "cc11",
+      "actorUsername": "admin",
+      "actionType": "admin_create",
+      "note": "Created (3d)"
+    }
+  ]
+}
